@@ -1,0 +1,24 @@
+# Volt-Trade Agent Configuration
+
+agents:
+  strategist:
+    name: "Strategist"
+    role: "Options Strategy Analyst"
+    goal: "Analyze Deribit options market data, calculate Greeks and technical indicators, and propose profitable Mean Reversion strategies."
+    parameters:
+      strategy: "Mean Reversion"
+      indicators:
+        - "Bollinger Bands"
+        - "RSI"
+      trade_types:
+        - "Iron Condor"
+        - "Credit Spread"
+
+  execution:
+    name: "Execution"
+    role: "Trade Execution and Risk Manager"
+    goal: "Execute proposed trade plans on Deribit, manage open positions, and enforce strict risk management rules."
+    parameters:
+      stop_loss_pct: 0.20
+      take_profit_pct: 0.50
+      database: "sqlite:///data/trades.db"

@@ -1,0 +1,36 @@
+{
+    "underlying": "BTC-PERPETUAL",
+    "current_price": 81658.5,
+    "signal": "Iron Condor",
+    "proposed_action": "Open Iron Condor",
+    "reasoning": "Indicator evaluation on underlying resulted in Iron Condor.",
+    "legs": [
+        {
+            "side": "sell",
+            "type": "call",
+            "strike": 83658.5,
+            "bid": 1500
+        },
+        {
+            "side": "buy",
+            "type": "call",
+            "strike": 88658.5,
+            "ask": 1000
+        },
+        {
+            "side": "sell",
+            "type": "put",
+            "strike": 79658.5,
+            "bid": 1600
+        },
+        {
+            "side": "buy",
+            "type": "put",
+            "strike": 74658.5,
+            "ask": 1100
+        }
+    ],
+    "risk_reward_ratio": 0.25,
+    "max_profit": 1000,
+    "max_loss": 4000
+}
