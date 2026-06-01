@@ -47,7 +47,7 @@ When you are ready to trade live (ensure your API keys are added in `src/data_la
 ```bash
 python main.py
 ```
-
+.
 ## Database
 All executed trades are logged to a local SQLite database located at `data/trades.db`. You can query this database to review performance and execution logs.
 
